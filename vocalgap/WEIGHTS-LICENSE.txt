@@ -1,0 +1,19 @@
+VocalGap 0.1.0 weights (vocalgap.bin)
+Copyright (c) 2026 ayuuxh2
+https://github.com/ayuuxh2/vocalgap
+
+Licensed under the Creative Commons Attribution 4.0 International license.
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Credit VocalGap by ayuuxh2, link the license, and indicate changes.
+
+Training attribution
+Google FLEURS by Alexis Conneau et al. (CC BY 4.0)
+https://huggingface.co/datasets/google/fleurs
+VocalSet by Julia Wilkins, Prem Seetharaman, Alison Wahl and Bryan Pardo (CC BY 4.0)
+https://doi.org/10.5281/zenodo.1442513
+
+Selected spoken clips and isolated long vowels were trimmed, resampled, mixed
+with synthetic interference, and converted to feature and activity targets.
+The original recordings are not included in these weights.

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vocalgap"
+version = "0.1.0"
+description = "Find low-voice edit points in audio on your CPU"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text="MIT for code, CC BY 4.0 for model weights"}
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.urls]
+Source = "https://github.com/ayuuxh2/vocalgap"
+Demo = "https://ayuuxh2.github.io/vocalgap/"
+
+[project.scripts]
+vocalgap = "vocalgap.__main__:main"
+
+[tool.setuptools]
+packages = ["vocalgap"]
+
+[tool.setuptools.package-data]
+vocalgap = ["vocalgap.bin", "MODEL.md", "WEIGHTS-LICENSE.txt"]

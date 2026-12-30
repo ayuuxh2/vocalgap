@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f5ee">
+<meta name="description" content="Find low-voice edit points in audio. A tiny open model runs in your browser. Listen to each gap and export cues to Audacity, CSV or JSON.">
+<title>VocalGap · Find the quiet between voices</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23cbfc60'/%3E%3Cpath d='M8 18v4m6-12v20m6-15v10m6-18v26m6-17v8' stroke='%23132d24' stroke-linecap='round' stroke-width='3'/%3E%3C/svg%3E">
+<style>__CSS__</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="logo" viewBox="0 0 40 40"><path d="M6 18v4m7-12v20m7-15v10m7-18v26m7-17v8" stroke-width="3.4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M5 5v14m14-14L8 12l11 7Z" fill="currentColor"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z" fill="currentColor"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 15v5h16v-5"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 1 1 18 0v4M3 14a2 2 0 0 1 2-2h2v8H5a2 2 0 0 1-2-2Zm18 0a2 2 0 0 0-2-2h-2v8h2a2 2 0 0 0 2-2Z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5V3H3v13h2"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 5v2"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="adjust" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+</svg>
+<header class="wrap">
+  <div class="brand"><svg><use href="#logo"/></svg>VocalGap</div>
+  <nav><button id="about">How it works</button><a href="https://github.com/ayuuxh2/vocalgap" target="_blank" rel="noopener">GitHub <svg><use href="#external"/></svg></a></nav>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div><h1>Find the gaps <em>between voices.</em></h1>
+      <p>See where vocals drop out. Listen to the cut before you export.</p></div>
+    <div class="open"><button id="open" class="btn primary"><svg><use href="#upload"/></svg>Open audio</button>
+    <input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg,.opus,.aac" hidden>
+    <small><svg><use href="#lock"/></svg>Processed on this device</small></div>
+  </section>
+  <div id="error" role="alert" hidden></div>
+  <section id="deck" class="deck" aria-label="Audio player">
+    <div class="track">
+      <div class="track-title"><span id="sample">DEMO</span><h2 id="filename">Studio check</h2></div>
+      <button id="demo" hidden>Load demo</button>
+      <span id="state" role="status">Analysing audio…</span>
+    </div>
+    <div id="scope" tabindex="0" role="slider" aria-label="Track position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <canvas id="wave"></canvas><div id="cursor"></div><div id="hover" hidden></div>
+    </div>
+    <div class="deck-bottom">
+      <div class="transport"><button id="previous" aria-label="Previous cue" title="Previous cue"><svg><use href="#prev"/></svg></button><button id="toggle" aria-label="Play" title="Play or pause (Space)" disabled><svg><use id="playicon" href="#play"/></svg></button><button id="following" aria-label="Next cue" title="Next cue"><svg><use href="#next"/></svg></button><div class="clock"><strong id="elapsed">0:00.00</strong><span>/</span><span id="duration">0:00.00</span></div></div>
+      <div class="legend"><span>Voice</span><span>Low voice</span></div>
+    </div>
+  </section>
+  <section class="results">
+    <div class="bar">
+      <div class="title"><h2>Suggested cuts</h2><span id="count" aria-live="polite">0</span></div>
+      <div class="actions">
+        <button id="tune" class="btn" aria-expanded="false" aria-controls="settings"><svg><use href="#adjust"/></svg>Adjust</button>
+        <div class="export"><button id="export" class="btn" aria-expanded="false" aria-controls="formats" disabled><svg><use href="#download"/></svg>Export</button>
+        <div id="formats" hidden><button data-format="labels">Audacity labels</button><button data-format="csv">CSV</button><button data-format="json">JSON</button></div></div>
+      </div>
+    </div>
+    <div id="settings" hidden>
+      <label>Max voice score <output id="thV">0.35</output><input type="range" id="th" min="5" max="85" step="5" value="35"></label>
+      <label>Minimum gap <output id="minV">0.40 s</output><input type="range" id="min" min="10" max="300" step="10" value="40"></label>
+      <label>Edge padding <output id="padV">0.12 s</output><input type="range" id="pad" min="0" max="50" step="2" value="12"></label>
+      <button id="reset">Reset</button>
+      <small>Lower the maximum score for stricter detection. Padding keeps cues away from the voice at each edge.</small>
+    </div>
+    <div id="list"></div><button id="more" class="btn" hidden>Show more</button>
+  </section>
+  <footer><span>VocalGap 0.1 · CPU model</span><button id="offline"><svg><use href="#download"/></svg>Save offline app</button></footer>
+</main>
+<div id="drop" hidden>Drop an audio file</div>
+<div id="toast" role="status" hidden></div>
+<dialog id="info">
+  <button id="close" class="btn" aria-label="Close dialog">×</button>
+  <h2>How it works</h2>
+  <p>Open a local file or drop one here. The model estimates voice activity every 20 milliseconds. The green regions have low scores. Use Preview to hear both sides of a proposed cut.</p>
+  <p>It learned from speech in Hindi, Punjabi and English, plus sustained vowels with synthetic noise. Dense instruments, backing vocals, or very quiet voices can fool it. Check each cue by ear.</p>
+  <p>The demo is synthetic speech with room noise. The app runs locally, even when you save the page and open it offline.</p>
+  <p><kbd>Space</kbd> Play or pause. Use the arrow keys on the timeline to seek.</p>
+  <p><a href="https://github.com/ayuuxh2/vocalgap/blob/main/vocalgap/MODEL.md" target="_blank" rel="noopener">Model card and evaluation ↗</a></p>
+  <small>VocalGap by ayuuxh2. Code under MIT, weights under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Trained with Google FLEURS and VocalSet by Wilkins, Seetharaman, Wahl and Pardo.</small>
+</dialog>
+<script id="engine">__ENGINE__</script>
+<script id="worker" type="text/plain">__WORKER__</script>
+<script id="model" type="text/plain">__MODEL__</script>
+<script id="wasm" type="text/plain">__WASM__</script>
+<script id="lesson" type="text/plain">__LESSON__</script>
+<script>__APP__</script>
+</body>
+</html>

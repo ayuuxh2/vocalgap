@@ -1,0 +1,537 @@
+{
+  "seed": 7031,
+  "threads": 2,
+  "epochs": 26,
+  "selected_epoch": 24,
+  "exported_floats": 23425,
+  "training": {
+    "hi_in": {
+      "files": 320,
+      "scenes": 640,
+      "file_list_sha256": "1ed14b83a108aa4a7e85e21c91929ecdf9df086d11be05af1ca7dc6ba19ae020"
+    },
+    "pa_in": {
+      "files": 320,
+      "scenes": 640,
+      "file_list_sha256": "b6090e05a624673910030ea167cce45127f8cb910189bc49fa5c71c1bc60edf8"
+    },
+    "en_us": {
+      "files": 320,
+      "scenes": 640,
+      "file_list_sha256": "146ca055b017236f3830c29d0b1f5bf57e855d193ade1c99c66f3a1a8a6e56a8"
+    },
+    "vowels": {
+      "files": 140,
+      "scenes": 280,
+      "file_list_sha256": "bf40179cc4346808341cb282a874e530382ddad322f0e01c64125f1d2f4da2dd"
+    }
+  },
+  "validation_history": [
+    {
+      "f1": 0.8397,
+      "precision": 0.78308,
+      "recall": 0.90516,
+      "frames": 65600
+    },
+    {
+      "f1": 0.87291,
+      "precision": 0.88496,
+      "recall": 0.86118,
+      "frames": 65600
+    },
+    {
+      "f1": 0.88286,
+      "precision": 0.91744,
+      "recall": 0.85079,
+      "frames": 65600
+    },
+    {
+      "f1": 0.89663,
+      "precision": 0.90008,
+      "recall": 0.89321,
+      "frames": 65600
+    },
+    {
+      "f1": 0.89357,
+      "precision": 0.93311,
+      "recall": 0.85725,
+      "frames": 65600
+    },
+    {
+      "f1": 0.89941,
+      "precision": 0.93126,
+      "recall": 0.86967,
+      "frames": 65600
+    },
+    {
+      "f1": 0.8963,
+      "precision": 0.89584,
+      "recall": 0.89675,
+      "frames": 65600
+    },
+    {
+      "f1": 0.90678,
+      "precision": 0.94104,
+      "recall": 0.87493,
+      "frames": 65600
+    },
+    {
+      "f1": 0.91036,
+      "precision": 0.92263,
+      "recall": 0.89842,
+      "frames": 65600
+    },
+    {
+      "f1": 0.88803,
+      "precision": 0.96208,
+      "recall": 0.82457,
+      "frames": 65600
+    },
+    {
+      "f1": 0.90635,
+      "precision": 0.93722,
+      "recall": 0.87745,
+      "frames": 65600
+    },
+    {
+      "f1": 0.91646,
+      "precision": 0.94153,
+      "recall": 0.89269,
+      "frames": 65600
+    },
+    {
+      "f1": 0.91347,
+      "precision": 0.94726,
+      "recall": 0.88201,
+      "frames": 65600
+    },
+    {
+      "f1": 0.90482,
+      "precision": 0.96267,
+      "recall": 0.85352,
+      "frames": 65600
+    },
+    {
+      "f1": 0.90524,
+      "precision": 0.97268,
+      "recall": 0.84654,
+      "frames": 65600
+    },
+    {
+      "f1": 0.91838,
+      "precision": 0.95602,
+      "recall": 0.8836,
+      "frames": 65600
+    },
+    {
+      "f1": 0.9114,
+      "precision": 0.96864,
+      "recall": 0.86055,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92371,
+      "precision": 0.94679,
+      "recall": 0.90172,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92016,
+      "precision": 0.95279,
+      "recall": 0.88969,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92116,
+      "precision": 0.9632,
+      "recall": 0.88264,
+      "frames": 65600
+    },
+    {
+      "f1": 0.91997,
+      "precision": 0.95595,
+      "recall": 0.88659,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92242,
+      "precision": 0.96077,
+      "recall": 0.88701,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92219,
+      "precision": 0.95688,
+      "recall": 0.88993,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92383,
+      "precision": 0.95776,
+      "recall": 0.89222,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92258,
+      "precision": 0.95963,
+      "recall": 0.88829,
+      "frames": 65600
+    },
+    {
+      "f1": 0.92333,
+      "precision": 0.95782,
+      "recall": 0.89123,
+      "frames": 65600
+    }
+  ],
+  "rms_db": -16,
+  "max_export_difference": 1.9073486328125e-06,
+  "validation": {
+    "sources": {
+      "hi_in": {
+        "files": 48,
+        "scenes": 48,
+        "file_list_sha256": "a4b02bd934bd727365f59eefce7d745271feb8e0973d5836e6841c6cdb20fa1b"
+      },
+      "pa_in": {
+        "files": 48,
+        "scenes": 48,
+        "file_list_sha256": "2f9c8b59bbea733594d556764d9849fad801367a68a6a73959a71963ff0acf41"
+      },
+      "en_us": {
+        "files": 48,
+        "scenes": 48,
+        "file_list_sha256": "3e43db62219fe6e34c85d9e57c29c34796cb91c4cbb67edecbe9d07516f5d14f"
+      },
+      "vowels": {
+        "files": 20,
+        "scenes": 20,
+        "file_list_sha256": "f6b700b7a5b93860b5a1814aeee49fa94a43f7c136f037c9fb52a08759a16002"
+      }
+    },
+    "hi_in": {
+      "model": {
+        "f1": 0.93609,
+        "precision": 0.95832,
+        "recall": 0.91487,
+        "frames": 19200
+      },
+      "rms": {
+        "f1": 0.78535,
+        "precision": 0.67716,
+        "recall": 0.93468,
+        "frames": 19200
+      },
+      "proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 42,
+        "cues": 86,
+        "cues_near_voice": 5,
+        "suggested_frames": 4333,
+        "voiced_suggested_frames": 150
+      },
+      "rms_proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 12,
+        "cues": 16,
+        "cues_near_voice": 0,
+        "suggested_frames": 591,
+        "voiced_suggested_frames": 2
+      }
+    },
+    "pa_in": {
+      "model": {
+        "f1": 0.92729,
+        "precision": 0.95185,
+        "recall": 0.90396,
+        "frames": 19200
+      },
+      "rms": {
+        "f1": 0.76313,
+        "precision": 0.64586,
+        "recall": 0.93244,
+        "frames": 19200
+      },
+      "proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 43,
+        "cues": 91,
+        "cues_near_voice": 3,
+        "suggested_frames": 5127,
+        "voiced_suggested_frames": 213
+      },
+      "rms_proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 12,
+        "cues": 24,
+        "cues_near_voice": 0,
+        "suggested_frames": 1164,
+        "voiced_suggested_frames": 0
+      }
+    },
+    "en_us": {
+      "model": {
+        "f1": 0.9408,
+        "precision": 0.96566,
+        "recall": 0.91719,
+        "frames": 19200
+      },
+      "rms": {
+        "f1": 0.77288,
+        "precision": 0.68728,
+        "recall": 0.88283,
+        "frames": 19200
+      },
+      "proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 48,
+        "cues": 107,
+        "cues_near_voice": 6,
+        "suggested_frames": 5650,
+        "voiced_suggested_frames": 293
+      },
+      "rms_proposals": {
+        "scenes": 48,
+        "scenes_with_cues": 22,
+        "cues": 39,
+        "cues_near_voice": 0,
+        "suggested_frames": 1710,
+        "voiced_suggested_frames": 56
+      }
+    },
+    "vowels": {
+      "model": {
+        "f1": 0.83741,
+        "precision": 0.95074,
+        "recall": 0.74822,
+        "frames": 8000
+      },
+      "rms": {
+        "f1": 0.75796,
+        "precision": 0.63582,
+        "recall": 0.93819,
+        "frames": 8000
+      },
+      "proposals": {
+        "scenes": 20,
+        "scenes_with_cues": 19,
+        "cues": 43,
+        "cues_near_voice": 7,
+        "suggested_frames": 2840,
+        "voiced_suggested_frames": 554
+      },
+      "rms_proposals": {
+        "scenes": 20,
+        "scenes_with_cues": 6,
+        "cues": 11,
+        "cues_near_voice": 0,
+        "suggested_frames": 426,
+        "voiced_suggested_frames": 87
+      }
+    },
+    "all": {
+      "model": {
+        "f1": 0.92383,
+        "precision": 0.95776,
+        "recall": 0.89222,
+        "frames": 65600
+      },
+      "rms": {
+        "f1": 0.77191,
+        "precision": 0.66503,
+        "recall": 0.91972,
+        "frames": 65600
+      },
+      "proposals": {
+        "scenes": 164,
+        "scenes_with_cues": 152,
+        "cues": 327,
+        "cues_near_voice": 21,
+        "suggested_frames": 17950,
+        "voiced_suggested_frames": 1210
+      },
+      "rms_proposals": {
+        "scenes": 164,
+        "scenes_with_cues": 52,
+        "cues": 90,
+        "cues_near_voice": 0,
+        "suggested_frames": 3891,
+        "voiced_suggested_frames": 145
+      }
+    }
+  },
+  "test": {
+    "sources": {
+      "hi_in": {
+        "files": 80,
+        "scenes": 80,
+        "file_list_sha256": "c77e2de1e8dfd302f57f9e33deb2f2d64b0bb2a5cd10eb0a5134aca1a82fb689"
+      },
+      "pa_in": {
+        "files": 80,
+        "scenes": 80,
+        "file_list_sha256": "823e9b1b9ea89dffc6d56acd92f48df0167638aceb5d0fa2021413a1df93b6c9"
+      },
+      "en_us": {
+        "files": 80,
+        "scenes": 80,
+        "file_list_sha256": "5e0f4fceb75bd7e4f923f0362f64fc25a500f588e5f78a82ba154f3a6c3e80e2"
+      },
+      "vowels": {
+        "files": 40,
+        "scenes": 40,
+        "file_list_sha256": "a2e3eff18ca612e0db6ca92d3b48f983f0280b271df9da66e08ebef3617183b0"
+      }
+    },
+    "hi_in": {
+      "model": {
+        "f1": 0.92339,
+        "precision": 0.94605,
+        "recall": 0.9018,
+        "frames": 32000
+      },
+      "rms": {
+        "f1": 0.76714,
+        "precision": 0.66574,
+        "recall": 0.90498,
+        "frames": 32000
+      },
+      "proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 75,
+        "cues": 159,
+        "cues_near_voice": 5,
+        "suggested_frames": 7503,
+        "voiced_suggested_frames": 313
+      },
+      "rms_proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 25,
+        "cues": 50,
+        "cues_near_voice": 5,
+        "suggested_frames": 1684,
+        "voiced_suggested_frames": 81
+      }
+    },
+    "pa_in": {
+      "model": {
+        "f1": 0.93214,
+        "precision": 0.95735,
+        "recall": 0.90822,
+        "frames": 32000
+      },
+      "rms": {
+        "f1": 0.77353,
+        "precision": 0.6683,
+        "recall": 0.91808,
+        "frames": 32000
+      },
+      "proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 75,
+        "cues": 169,
+        "cues_near_voice": 4,
+        "suggested_frames": 7826,
+        "voiced_suggested_frames": 218
+      },
+      "rms_proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 21,
+        "cues": 35,
+        "cues_near_voice": 0,
+        "suggested_frames": 1275,
+        "voiced_suggested_frames": 26
+      }
+    },
+    "en_us": {
+      "model": {
+        "f1": 0.92097,
+        "precision": 0.93742,
+        "recall": 0.90508,
+        "frames": 32000
+      },
+      "rms": {
+        "f1": 0.76247,
+        "precision": 0.64254,
+        "recall": 0.93745,
+        "frames": 32000
+      },
+      "proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 73,
+        "cues": 168,
+        "cues_near_voice": 15,
+        "suggested_frames": 8269,
+        "voiced_suggested_frames": 562
+      },
+      "rms_proposals": {
+        "scenes": 80,
+        "scenes_with_cues": 20,
+        "cues": 36,
+        "cues_near_voice": 3,
+        "suggested_frames": 1358,
+        "voiced_suggested_frames": 34
+      }
+    },
+    "vowels": {
+      "model": {
+        "f1": 0.90207,
+        "precision": 0.9664,
+        "recall": 0.84576,
+        "frames": 16000
+      },
+      "rms": {
+        "f1": 0.75514,
+        "precision": 0.62074,
+        "recall": 0.96384,
+        "frames": 16000
+      },
+      "proposals": {
+        "scenes": 40,
+        "scenes_with_cues": 39,
+        "cues": 98,
+        "cues_near_voice": 11,
+        "suggested_frames": 5192,
+        "voiced_suggested_frames": 637
+      },
+      "rms_proposals": {
+        "scenes": 40,
+        "scenes_with_cues": 10,
+        "cues": 16,
+        "cues_near_voice": 1,
+        "suggested_frames": 760,
+        "voiced_suggested_frames": 138
+      }
+    },
+    "all": {
+      "model": {
+        "f1": 0.92247,
+        "precision": 0.94938,
+        "recall": 0.89705,
+        "frames": 112000
+      },
+      "rms": {
+        "f1": 0.76591,
+        "precision": 0.65304,
+        "recall": 0.92594,
+        "frames": 112000
+      },
+      "proposals": {
+        "scenes": 280,
+        "scenes_with_cues": 262,
+        "cues": 594,
+        "cues_near_voice": 35,
+        "suggested_frames": 28790,
+        "voiced_suggested_frames": 1730
+      },
+      "rms_proposals": {
+        "scenes": 280,
+        "scenes_with_cues": 76,
+        "cues": 137,
+        "cues_near_voice": 9,
+        "suggested_frames": 5077,
+        "voiced_suggested_frames": 279
+      }
+    }
+  }
+}

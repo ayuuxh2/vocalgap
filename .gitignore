@@ -1,0 +1,17 @@
+__pycache__/
+*.egg-info/
+*.py[co]
+.venv/
+.build/
+dist/
+build/
+.cache/
+samples/
+*.wav
+*.mp3
+!web/sample.mp3
+*.flac
+*.pt
+.env*
+*.log
+node_modules/
