@@ -10,17 +10,17 @@
 
 Start with **Money Trees × Brown Rang**. Listen for the last word of the rap as the next voice fades in.
 
-We picked these five edits from the top of [Side B’s listener rankings](https://mix.ayuuxh.com/). Listeners rate each transition for smoothness and excitement. All five edits predate VocalGap.
+These edits predate VocalGap. We picked the top five from [Side B](https://mix.ayuuxh.com/), where listeners rate smoothness and excitement.
 
-Play a full edit or tap a timestamp to hear the four seconds leading into the switch.
+Tap a timestamp to start four seconds before the switch.
 
-| Full edit | Length | Jump to blend |
-| --- | ---: | ---: |
-| [Money Trees × Brown Rang](https://mix.ayuuxh.com/audio/e5678f1947ac64ba071bea484f98f323c62a9abf61cf160c30923d51ca5ba8e8) | 0:54 | [▶ 0:11](https://mix.ayuuxh.com/audio/e5678f1947ac64ba071bea484f98f323c62a9abf61cf160c30923d51ca5ba8e8#t=11.494) |
-| [Sorry × Main Tera Boyfriend](https://mix.ayuuxh.com/audio/4114a3a500bd83dfe382e4d73a2460391136e56e38b309686de6cf814816bbb3) | 0:33 | [▶ 0:11](https://mix.ayuuxh.com/audio/4114a3a500bd83dfe382e4d73a2460391136e56e38b309686de6cf814816bbb3#t=11) |
-| [Love the Way You Lie × Faded](https://mix.ayuuxh.com/audio/1afc76b8f7a61b5ce37688b9a58740d1fa5e53cba04f3f709eedc2e551f45141) | 0:33 | [▶ 0:11](https://mix.ayuuxh.com/audio/1afc76b8f7a61b5ce37688b9a58740d1fa5e53cba04f3f709eedc2e551f45141#t=11) |
-| [Hate Me × Hypnotic (Lofi)](https://mix.ayuuxh.com/audio/b9e28f8766ead9ec1073a2c7a3d1f524ed79da95e6154a18af1fe53974024f89) | 0:39 | [▶ 0:10](https://mix.ayuuxh.com/audio/b9e28f8766ead9ec1073a2c7a3d1f524ed79da95e6154a18af1fe53974024f89#t=10.001) |
-| [Levitating × Mi Gente](https://mix.ayuuxh.com/audio/0b5b63bd4111689b6c745769aef7d356386bee7e6df811315a1cc60b232073ec) | 0:33 | [▶ 0:11](https://mix.ayuuxh.com/audio/0b5b63bd4111689b6c745769aef7d356386bee7e6df811315a1cc60b232073ec#t=11) |
+| Full edit | Blend |
+| --- | ---: |
+| [Money Trees × Brown Rang](https://mix.ayuuxh.com/audio/e5678f1947ac64ba071bea484f98f323c62a9abf61cf160c30923d51ca5ba8e8) (0:54) | [▶&nbsp;0:11](https://mix.ayuuxh.com/audio/e5678f1947ac64ba071bea484f98f323c62a9abf61cf160c30923d51ca5ba8e8#t=11.494) |
+| [Sorry × Main Tera Boyfriend](https://mix.ayuuxh.com/audio/4114a3a500bd83dfe382e4d73a2460391136e56e38b309686de6cf814816bbb3) (0:33) | [▶&nbsp;0:11](https://mix.ayuuxh.com/audio/4114a3a500bd83dfe382e4d73a2460391136e56e38b309686de6cf814816bbb3#t=11) |
+| [Love the Way You Lie × Faded](https://mix.ayuuxh.com/audio/1afc76b8f7a61b5ce37688b9a58740d1fa5e53cba04f3f709eedc2e551f45141) (0:33) | [▶&nbsp;0:11](https://mix.ayuuxh.com/audio/1afc76b8f7a61b5ce37688b9a58740d1fa5e53cba04f3f709eedc2e551f45141#t=11) |
+| [Hate Me × Hypnotic (Lofi)](https://mix.ayuuxh.com/audio/b9e28f8766ead9ec1073a2c7a3d1f524ed79da95e6154a18af1fe53974024f89) (0:39) | [▶&nbsp;0:10](https://mix.ayuuxh.com/audio/b9e28f8766ead9ec1073a2c7a3d1f524ed79da95e6154a18af1fe53974024f89#t=10.001) |
+| [Levitating × Mi Gente](https://mix.ayuuxh.com/audio/0b5b63bd4111689b6c745769aef7d356386bee7e6df811315a1cc60b232073ec) (0:33) | [▶&nbsp;0:11](https://mix.ayuuxh.com/audio/0b5b63bd4111689b6c745769aef7d356386bee7e6df811315a1cc60b232073ec#t=11) |
 
 ## Try it in a minute
 
